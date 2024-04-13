@@ -1,6 +1,4 @@
-## how to run
-
-### Tools
+## how to run### Tools
 
 -   Docker
 -   Docker Compose
@@ -42,16 +40,21 @@ values:
 -   test = database/test.sql
 
 in case of anofer value, it try use the value as the dataset file path. 
+
 ### Run
 
 ```
-$ git clone git@github.com:SI-DABE/todo-list.git
-$ cd todo-list
-$ docker compose run --rm composer composer install
-$ docker compose up -d
+$ git clone https://github.com/SamuelPatrickMeneses/LojaDecamisetasPHP.git
+$ cd /LojaDecamisetasPHP/
+$ ./run composer install
+$ ./run composer dump-autoload
+$ ./run up -d
+$ ./run db:reset 
 ```
 
 ### Run tests 
 ```
-$ docker compose exec php ./vendor/bin/phpunit tests --color
+$ ./run <test path> 
 ```
+
+Access http://localhost
