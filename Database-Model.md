@@ -1,8 +1,6 @@
-# this application use a mysql instance
-
 ![database model](https://raw.githubusercontent.com/SamuelPatrickMeneses/LojaDecamisetasPHP/main/.github/wiki/images/db_model.svg)
 
-## Table description
+## Table descriptions
 
 ### Users Table:  
 Stores user information including their ID, username, password, email, phone number, notification settings, last login timestamp, time zone offset, and tax ID. It has indexes on email and username for efficient retrieval.  
@@ -39,3 +37,8 @@ Stores user information including their ID, username, password, email, phone num
 
 ### API Public Key Table:  
  Keeps track of public keys used for API authentication, including the key ID, text, and creation timestamp.
+
+## Triggers  
+ the trigger are declared in the /database/triggers.sql file.
+- update_product_price_on_update and update_product_price_on_insert  
+ update the product price value(used to quickly provide a price for products viewed in lists) when a product variant registry is write.
