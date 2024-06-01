@@ -1,6 +1,6 @@
 ![database model](https://raw.githubusercontent.com/SamuelPatrickMeneses/LojaDecamisetasPHP/main/.github/wiki/images/db_model.svg)
 
-delivery explanation in this video [[explanation video](https://img.youtu.be/vi/JGgf0YknUS8/0.jpg)](https://www.youtube.com/watch?v=JGgf0YknUS8)
+delivery explanation in this video [[explanation video](https://img.youtube.com/vi/JGgf0YknUS8/0.jpg)](https://www.youtube.com/watch?v=JGgf0YknUS8)
 
 ## Table descriptions
 
